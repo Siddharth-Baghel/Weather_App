@@ -1,0 +1,240 @@
+*,*::after,*::before{
+    margin: 0;
+    border : 0;
+    box-sizing: border-box;
+    font-family: 'Merriweather Sans',sans-serif;
+}
+:root {
+  --colorDark1: #112D4E;
+  --colorDark2: #3F72AF;
+  --colorLight1: #DBE2EF;
+  --colorLight2: #F9F7F7;
+}
+.wrapper{
+    height: 100vh;
+    width: 100vw;
+    color: var(--colorLight2);
+    background-image: linear-gradient(160deg,#112d4e 0%,#3f72af 100%);
+}
+.container{
+    width: 550px;
+    margin: 0 auto;
+    
+}
+h1{
+    text-align: center;
+    padding: 20px;
+    text-transform: uppercase;
+}
+.Tabs-container{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3rem;
+}
+.tabs{
+    cursor: pointer;
+    padding:5px 8px ;
+    font-size: 0.875rem ;
+    letter-spacing: 1.75px;
+}
+.currentTab{
+    background-color: rgba(219,226,239,0.5);
+    border-radius: 4px;
+}
+.allSectionContainer{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center; 
+    margin-block: 4rem;
+    width: 100%;
+     flex-direction: column;
+}
+.gtbutton{
+    all:unset;
+    font-size: .85rem;
+    text-transform: uppercase;
+    border-radius: 5px;
+    background-color: var(--colorDark2);
+    cursor :pointer;
+    padding: 10px 30px;
+}
+.GraLocContainer1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.GraLocContainer{
+    display: none;
+}
+ .GraLocContainer.active{
+    display: flex;
+ }
+ .GraLocContainer img{
+    margin-bottom: 2rem;
+ }
+.h21{
+    font-size: 1.75rem;
+    font-weight: 600;
+ }
+.p1{
+    font-size: .85rem;
+    letter-spacing: .75px;
+    font-weight: 500;
+    margin: .75rem ;
+    margin-bottom: 1.75rem;
+ }
+
+.loading-container{
+    display: none;
+}
+.loading-container.active{
+    display: flex;
+}
+.loadingpara{
+    text-transform: uppercase;
+}
+.user-info-section{
+    display: none;
+    width: 100%;
+}
+.user-info-section.active{
+    display: flex;
+}
+.user-info-section h2[atomsphere-status]{
+    font-size: 1.5rem;
+    font-weight: 200;
+    padding-top: 1.3rem;
+}
+.user-info-section img{
+    width: 90px;
+    height: 90px;
+}
+.cityandflag{
+    display: flex;
+    gap:0 0.5rem;
+    align-items: center;
+}
+.cityandflag h2{
+    font-size: 2rem;
+}
+.cityandflag img{
+    width: 30px;
+    height: 30px;
+}
+div[user-temp]{
+    font-size: 2.75rem;
+    font-weight: 700;
+}
+div[Card-container]{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+}
+div[cards]{
+    width: 30%;
+    max-width: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(219,226,239,0.5);
+    padding: 1rem;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+div[cards] img{
+    width: 50px;
+    height: 50px;
+}
+div[cards] p:first-of-type{
+    font-size: 1.15rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+div[cards] p:last-of-type{
+    font-weight: 200;
+    font-size: 1rem;
+}
+.Search-form-Container{
+    display: none;
+    max-width: 550px;
+    width: 90%;
+    margin: 0 auto;
+    margin-bottom: 3rem;
+    gap: 0 10px;
+    justify-content: center;
+    align-content: center;
+}
+.Search-form-Container.active{
+    display: flex;
+}
+.Search-form-Container input{
+    all:unset;
+    width: calc(100% - 80px);
+    height: 40px;
+    padding: 0 20px;
+    background-color: rgba(219,226,239,0.5);
+    border-radius: 10px;
+}
+.Search-form-Container input::placeholder{
+    color: rgba(255,255,255,.7);
+}
+.Search-form-Container input:focus{
+    outline: 3px solid rgba(255,255,255,.7);
+}
+.Search-form-Container .gtbutton img{
+    width: 20px;
+    height: 20px;
+}
+.Search-form-Container .gtbutton{
+    /* all:unset; */
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    padding: unset;
+    object-fit: contain;
+    cursor: pointer;
+}
+div[not-found]{
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+div[not-found].active{
+    display: flex;
+    flex-direction: column;
+}
+/* Media-queries */
+
+@media (max-width:600px) {
+    div[Card-container]{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: space-between;
+    /* align-items: center; */
+    margin-top: 1rem;
+    gap :2rem;
+}
+.container{
+    width: 350px;
+    margin: 0 auto;
+    
+}
+div[cards]{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(219,226,239,0.5);
+    padding: 1rem;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+}
+}
